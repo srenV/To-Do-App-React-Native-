@@ -4,11 +4,6 @@ A modern Todo app for iOS and Android, built with **Expo**, **React Native**, an
 
 This project is a port of my [web app](https://github.com/srenV/To-Do-App-React-) to get familiar with **React Native** and **mobile builds**.
 
-## Installation (Android)
-
-Download the APK here:
-[APK Download (v1.0.0)](https://expo.dev/accounts/srenv/projects/TODO/builds/2198254e-f5b0-4f4f-a070-747dd7645b45)
-
 ##  Features
 
 -  **Create Tasks** - Add new todos with simple input
@@ -25,6 +20,11 @@ Download the APK here:
 - **NativeWind** (Tailwind utility classes)
 - **React Native Reanimated**
 - **Lucide React Native**
+
+## Installation (Android)
+
+Download the APK here:
+[APK Download (v1.0.0)](https://expo.dev/accounts/srenv/projects/TODO/builds/2198254e-f5b0-4f4f-a070-747dd7645b45)
 
 ##  Installation
 
